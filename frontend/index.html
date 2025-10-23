@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CIFAR-10 Classifier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CIFAR-10 Image Classifier</h1>
+
+    <div class="upload-area" id="upload-area">
+      <input type="file" id="file-input" accept="image/*" hidden />
+      <button id="upload-btn">اختر صورة</button>
+      <p>أو اسحب الصورة هنا</p>
+      <img id="preview" src="" alt="Preview" style="display: none;" />
+    </div>
+
+    <button id="predict-btn" disabled>تحليل الصورة</button>
+    <div class="spinner" id="spinner" style="display: none;"></div>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
